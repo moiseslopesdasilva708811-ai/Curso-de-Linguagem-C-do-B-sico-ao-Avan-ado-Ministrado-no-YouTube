@@ -1,0 +1,2 @@
+# Curso-de-Linguagem-C-do-B-sico-ao-Avan-ado-Ministrado-no-YouTube
+Curso sobre Linguagem C, Compilação e interpretação, Entrada e saída, Operações aritméticas, Operações bit a bit, Tipos de dados, Funções, Tipos de recursão, Ponteiros, Alocação dinâmica de memória, Estruturas de dados elementares, Gerenciamento de memória, Separação entre código e cabeçalhos. Ligação e carga. Gerenciamento de código
