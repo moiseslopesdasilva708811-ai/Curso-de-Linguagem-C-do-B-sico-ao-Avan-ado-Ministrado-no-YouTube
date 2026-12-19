@@ -102,20 +102,14 @@ Cada semana corresponde a uma unidade da disciplina. A regra é simples: separe 
 
 ### Unidade I: Fundamentos da Linguagem C
 
-**Período:** 11/08/2026 a 16/09/2026
-
 - Linguagem C
 - Compilação e interpretação
 - Entrada e saída de dados
 - Operações aritméticas
 - Operações bit a bit (bitwise)
 - Tipos de dados
-
-**Atividade avaliativa:** implementação da terceira questão da Atividade Avaliativa I.
-
+  
 ### Unidade II: Funções, Ponteiros e Memória
-
-**Período:** 22/09/2026 a 27/10/2026
 
 - Funções
 - Tipos de recursão
@@ -132,11 +126,7 @@ Cada semana corresponde a uma unidade da disciplina. A regra é simples: separe 
 - Alocação e liberação dinâmica de memória
 - Construção de estruturas de dados elementares
 
-**Material complementar:** [BEC1121, Projetos](https://docs.google.com/document/d/1_oCA5a8NAijGc_Jt6az6CZIkP7L0jrGlLeJWjHQeRFk/edit?usp=sharing)
-
 ### Unidade III: Organização, Depuração e Segurança
-
-**Período:** 03/11/2026 a 15/12/2026
 
 - Separação entre código-fonte e arquivos de cabeçalho
 - Ligação (linking) e carga (loading)
